@@ -1,0 +1,30 @@
+body{
+    font-family: Arial;
+    background: #f4f6f9;
+}
+form{
+    background:#fff;
+    padding:20px;
+    width:300px;
+    margin:40px auto;
+    border-radius:6px;
+}
+input,select,button{
+    width:100%;
+    padding:8px;
+    margin:5px 0;
+}
+button{
+    background:#007bff;
+    color:white;
+    border:none;
+}
+table{
+    background:white;
+    margin:20px auto;
+    border-collapse:collapse;
+}
+th,td{
+    padding:8px 12px;
+    border:1px solid #ccc;
+}
